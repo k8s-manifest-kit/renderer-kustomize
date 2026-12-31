@@ -6,7 +6,7 @@ require (
 	github.com/k8s-manifest-kit/engine v0.2.1-0.20261225200058-eb00e221c12c
 	github.com/k8s-manifest-kit/pkg v0.2.1-0.20261225195939-9c8003813430
 	github.com/lburgazzoli/gomega-matchers v0.7.0
-	github.com/onsi/gomega v1.47.5
+	github.com/onsi/gomega v1.47.6
 	github.com/rs/xid v1.6.0
 	github.com/spf13/afero v1.16.1
 	gopkg.in/yaml.v3 v3.0.1
